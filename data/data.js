@@ -9,7 +9,7 @@ window.SITE_DATA = {
       "nameZh": "张赟",
       "title": "Professor, Vice Dean",
       "affiliation": "School of Media Engineering, Communication University of Zhejiang",
-      "summary": "His research interests include computer graphics, computer vision, image/video editing and stitching, and virtual reality.",
+      "summary": "His research interests include Computer Graphics, Computer vision, Artifitical Intelligence, and Virtual Reality.",
       "email": "zhangyun@cuz.edu.cn",
       "photo": "zhangyun.png",
       "actions": [
@@ -46,13 +46,11 @@ window.SITE_DATA = {
       }
   ],
   "interests": {
-      "summary": "Computer graphics, computer vision, machine learning, and virtual reality.",
+      "summary": "Computer Graphics, Computer Vision, Artifitical Intelligence, and Virtual Reality.",
       "items": [
           "Computer Graphics",
           "Computer Vision",
-          "Image / Video Editing",
-          "Image / Video Stitching",
-          "360° Images & Videos",
+          "Artifitical Intelligence",
           "Virtual Reality"
       ]
   },
@@ -64,7 +62,7 @@ window.SITE_DATA = {
               "year": 2026,
               "title": "Rectangling Stitched Images via Unsupervised Warping",
               "image": "teaser/CGI-2026-teaser.png",
-              "venueShort": "TVC (CGI)",
+              "venueShort": "TVC",
               "venueFull": "The Visual Computer (Computer Graphics International), 42: 388",
               "authors": [
                   {
