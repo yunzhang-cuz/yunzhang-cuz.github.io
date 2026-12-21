@@ -11,7 +11,7 @@ window.SITE_DATA = {
       "affiliation": "School of Media Engineering, Communication University of Zhejiang",
       "summary": "His research interests include computer graphics, computer vision, image/video editing and stitching, and virtual reality.",
       "email": "zhangyun@cuz.edu.cn",
-      "photo": "Imgs/zhangyun_cardiff.png",
+      "photo": "zhangyun.png",
       "actions": [
           {
               "label": "CV",
